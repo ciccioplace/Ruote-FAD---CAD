@@ -1,1 +1,1 @@
-# 🎡Ruota Famagosta - Cadorna 
+# Ruota Famagosta - Cadorna 
